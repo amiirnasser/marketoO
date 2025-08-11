@@ -1,0 +1,237 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+body {
+  background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    
+  }
+
+section {
+    width: 60%;
+    border: 1px solid #ccc;
+    width: fit-content;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 130px;
+    margin-bottom: 110px;
+}
+p {
+  font-weight: bold;
+  font-size: 14px; /* حجم الخط */
+  line-height: 1.5; /* المسافة بين السطور */
+  margin-bottom: 10px; /* المسافة بين الفقرات */
+  text-align: justify; /* محاذاة النص إلى اليمين واليسار */
+}
+ .chicken{
+  margin-bottom: 20px;
+
+}
+.pasta{
+width: 40%;
+}
+.meat{
+  width: 40%;
+  height: 40%;
+}
+.egg{
+  width: 40%;
+}
+.banta{
+  width: 40%;
+}
+.coffee{
+  width: 100%;
+  
+}
+
+
+
+img {
+    padding-bottom: 20px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 10px -30px;
+    border-radius: 10px;
+    
+}
+.butter{
+  width: 40%;
+}
+header {
+    background-color: white;
+    position: fixed; 
+    top: 0; 
+    width:100%;
+    height: 90px;
+    z-index: 1000; 
+    -webkit-box-shadow: 0 0 10px #c5c1c1;
+    -moz-box-shadow: 0 0 10px #c5c1c1;
+    box-shadow: 0 0 10px #848383;
+    margin-bottom: 100px;
+  }
+  
+  header .navigation {
+    display: flex;
+    justify-content:  flex-start; 
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    padding-right: 180px;
+    
+  }
+  
+  header .logo {
+    color: #43b182;
+    font-size: 26px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: var(--header-height);
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-left: 215px;
+    
+  }
+  @media (width < 768px) {
+    header .logo {
+        width: 100%;
+    }
+  }
+  
+  
+  header .logo img {
+    width: 100px;
+    max-width: 100px;
+    height: var(--header-height);
+   
+  }
+  
+  
+  header .main-nav {
+    display: flex;
+    margin-left: auto;
+    
+  }
+  
+  header .main-nav > li > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    position: relative;
+    color: black;
+    padding: 10px 40px;
+    overflow: hidden;
+    font-size: 18px;
+    transition: 0.4s;
+  }
+  
+  header .main-nav > li > a:hover {
+    color: #43b182;
+    background-color: #fafafa;
+  }
+  
+  header .main-nav > li > a::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background-color: #43b182;
+    top: 0px;
+    left: -100%;
+    transition: 0.4s;
+  }
+  
+  header .main-nav > li > a:hover::before {
+    left: 0;
+    
+    
+  }
+  ul {
+    list-style: none;
+  }
+  a {
+    text-decoration: none;
+  }
+  body {
+    scrollbar-color: url("bg.png"), -webkit-linear-gradient(bottom, #ffffff,#43b182);
+  }
+  ::-webkit-scrollbar {
+    width: 12px; 
+    
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: #43b182
+  
+  }
+  
+  ::-webkit-scrollbar-track {
+    background-color: #ffffff
+  }
+  h1 {
+    text-align: center;
+    font-weight: bold;
+    color: #000000;
+    margin-top: 60px;
+    transition: transform 0.3s ease-in-out;
+
+  }
+  h1:hover {
+    transform: scale(1.2); 
+  }
+  button {
+    height: 55px;
+    width: 40%;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 50px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #026905;
+      color: #fff;
+      border-radius: 10px;
+  }
+  button:hover {
+    background-color: #45a049;
+  }
+  header .main-nav .drop-down {
+    position: absolute;
+    z-index: 9999;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    top: -150px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: 0.4s;
+    padding: 5px 30px;
+    background-color: white;
+  }
+  header .main-nav .drop-down li a {
+    padding: 5px;
+    font-size: 18px;
+    color: black;
+    transition: 0.4s;
+    display: flex;
+    justify-content: center;
+    
+  }
+  header .main-nav .drop-down li a:hover {
+    color: var(--main-color);
+    background-color: #fafafa;
+  }
